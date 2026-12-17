@@ -31,25 +31,39 @@ Aplikasi web untuk mendukung proses peminjaman ruangan. Backend dibuat dengan Ja
 - Bootstrap akun admin pertama melalui konfigurasi environment jika admin belum tersedia.
 - Dokumentasi API melalui Springdoc OpenAPI.
 
-> Rincian alur dan aturan setiap fitur mengikuti implementasi aplikasi yang tersedia di repository.
-
 ## Dokumentasi desain
 
 ### Use case diagram
 
-![Use case diagram](docs/images/use-case.png)
-
-> **TODO:** Tambahkan gambar use case ke `docs/images/use-case.png` agar tampil di README.
+![Use case diagram](docs/use_case.pdf)
 
 ### Class diagram
 
-![Class diagram](docs/images/class-diagram.png)
+![Class diagram](docs/class-diagram&object-diagram.pdf)
 
-> **TODO:** Tambahkan gambar class diagram ke `docs/images/class-diagram.png` agar tampil di README.
+### Activity diagram
+
+![Activity diagram](docs/activity_diagram_peminjaman_ruang_diskusi.pdf)
+
+### Sequence diagram
+
+![Sequence diagram](docs/sequence_diagram.pdf)
+
+### Deployment diagram
+
+![Deployment diagram](docs/deployment_diagram_peminjaman_ruanganv3.pdf)
 
 ### Desain Figma
 
-[🔗 Buka desain di Figma](https://www.figma.com/) — **TODO:** ganti tautan ini dengan URL file/prototype Figma proyek.
+[🔗 Buka desain di Figma](https://www.figma.com/design/GBE1GseeP8xNj1pE9QOzip/kelola-ruangan-diskusi?node-id=0-1&t=4l4bjmOYVFzXEDMH-1)
+
+### Hasil Pengujian (Black Box)
+
+![Pengujian](docs/Pengujian_Blackbox.pdf)
+
+### PPT
+
+![PPT](docs/Presentasi_Sistem_Peminjaman_Ruang_Diskusi.pptx)
 
 ## Teknologi
 
