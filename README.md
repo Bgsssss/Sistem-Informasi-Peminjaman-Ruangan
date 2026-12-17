@@ -2,6 +2,13 @@
 
 Aplikasi web untuk mendukung proses peminjaman ruangan. Backend dibuat dengan Java dan Spring Boot, menggunakan MySQL sebagai database. Frontend statis (HTML, CSS, dan JavaScript) disertakan dalam aplikasi, sedangkan Nginx bertindak sebagai reverse proxy.
 
+**Anggota Tim:**
+- Bagas Saputra - 202343500499
+- Teguh Yuswanto - 202343500541
+- Bagas Akbar Gunawan - 202343500501
+- Yusuf Nugroho Prastyo - 202343500546
+
+
 ## Fitur
 
 ### Mahasiswa/pengguna
@@ -166,14 +173,10 @@ Untuk membangun paket aplikasi tanpa Docker:
 - `Dockerfile` — proses build dan image aplikasi
 - `docker-compose.yml` — konfigurasi layanan aplikasi, database, dan Nginx
 - `.env-example` — contoh variabel lingkungan
-- `docs/images/` — tempat menyimpan gambar dokumentasi seperti diagram use case dan class diagram
+- `docs/` — tempat menyimpan gambar dokumentasi seperti diagram use case dan class diagram
 
 ## Keamanan
 
 - Gunakan password yang kuat dan jangan menyimpan `.env` atau private key di Git.
 - Secara default, hanya Nginx yang mempublikasikan port ke host; database dan aplikasi berada di jaringan internal Docker.
 - Untuk penggunaan produksi, gunakan HTTPS, simpan rahasia melalui pengelola secret yang sesuai, dan tinjau konfigurasi deployment sebelum dipublikasikan.
-
-## Lisensi
-
-Belum ada informasi lisensi yang ditentukan di repository ini.
