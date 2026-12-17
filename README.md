@@ -33,6 +33,10 @@ Aplikasi web untuk mendukung proses peminjaman ruangan. Backend dibuat dengan Ja
 
 ## Dokumentasi desain
 
+### SRS
+
+![SRS](docs/SRS.pdf)
+
 ### Use case diagram
 
 ![Use case diagram](docs/use_case.pdf)
